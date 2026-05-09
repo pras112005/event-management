@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | EventX Pro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .faq-item {
+            margin-bottom: 15px;
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 20px;
+            background: var(--glass);
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+        .faq-question:hover {
+            color: var(--electric-blue);
+        }
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: 0.4s ease-out;
+            background: rgba(255,255,255,0.02);
+        }
+        .faq-item:hover .faq-answer {
+            max-height: 200px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <bdo dir="ltr">EVENT<span>X</span> PRO</bdo>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faq.html" class="active">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="section-padding text-center">
+        <h1 class="bebas">Your Questions, <span class="neon-text">Answered</span></h1>
+        <p>Everything you need to know about planning with EventX Pro.</p>
+    </header>
+
+    <section class="section-padding" style="max-width: 900px; margin: 0 auto;">
+        <div class="faq-item">
+            <div class="faq-question">How far in advance should I book? <span>+</span></div>
+            <div class="faq-answer">For luxury weddings and large concerts, we recommend booking <mark>6-12 months</mark> in advance to secure the best venues and talent.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Do you manage international events? <span>+</span></div>
+            <div class="faq-answer">Yes, EventX Pro has a global logistics network. We've managed events across <b>Europe, Asia, and North America</b>.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">What is your payment structure? <span>+</span></div>
+            <div class="faq-answer">We typically require a <i>50% deposit</i> to lock the date, with the balance due 30 days prior to the event.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Can you handle security for VIPs? <span>+</span></div>
+            <div class="faq-answer">Absolutely. We have a dedicated <u>Elite Security</u> division that handles celebrity protection and crowd control.</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 EventX Pro.</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

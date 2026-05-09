@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventX Pro | Luxury Event Management</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Internal CSS Demo */
+        .marquee-box {
+            background: var(--electric-blue);
+            color: white;
+            padding: 10px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MARQUEE - Academic Tag Demo -->
+    <div class="marquee-box">
+        <marquee behavior="scroll" direction="left">
+            🔥 UPCOMING: GLOBAL TECH CONFERENCE 2026 | 💎 ELITE WEDDING EXPO | 🎬 CELEBRITY RED CARPET NIGHT
+        </marquee>
+    </div>
+
+    <nav>
+        <div class="logo">
+            <bdo dir="ltr">EVENT<span>X</span> PRO</bdo>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="corporate-events.html">Corporate</a></li>
+            <li><a href="wedding-events.html">Weddings</a></li>
+            <li><a href="concert-management.html">Concerts</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">Book Now</a>
+    </nav>
+
+    <header class="hero">
+        <h1 class="bebas">Creating <span class="neon-text">Unforgettable</span> <br> <span class="typing-text"></span></h1>
+        <p>
+            <mark>EventX Pro</mark> is the premier destination for <b>luxury</b> experiences. 
+            We specialize in <i>master-class</i> event execution that leaves an <u>everlasting impression</u>.
+        </p>
+        <div class="flex" style="gap: 20px;">
+            <button class="btn btn-primary" onclick="bookNow('Main Platform')">Get Started</button>
+            <a href="corporate-events.html" class="btn btn-outline">Explore Services</a>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="text-center" style="margin-bottom: 50px;">
+            <small class="gold-text">WORLD-CLASS SERVICES</small>
+            <h2>Elite <span class="neon-text">Event Categories</span></h2>
+        </div>
+
+        <div class="grid grid-3">
+            <div class="glass-card text-center">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=400" alt="Corporate" style="width: 100%; border-radius: 10px; margin-bottom: 20px;" onmouseover="swapImage(this, 'https://images.unsplash.com/photo-1475721027187-4024733923f9?auto=format&fit=crop&q=80&w=400')" onmouseout="restoreImage(this)">
+                <h3>Corporate Excellence</h3>
+                <p><small>Conferences, Product Launches, Galas</small></p>
+                <a href="corporate-events.html" class="gold-text">Learn More →</a>
+            </div>
+            <div class="glass-card text-center">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=400" alt="Weddings" style="width: 100%; border-radius: 10px; margin-bottom: 20px;">
+                <h3>Luxury Weddings</h3>
+                <p><small>Royal Decor, Cinematic Themes</small></p>
+                <a href="wedding-events.html" class="gold-text">Learn More →</a>
+            </div>
+            <div class="glass-card text-center">
+                <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&q=80&w=400" alt="Concerts" style="width: 100%; border-radius: 10px; margin-bottom: 20px;">
+                <h3>Epic Concerts</h3>
+                <p><small>Sound, Light, Celebrity Management</small></p>
+                <a href="concert-management.html" class="gold-text">Learn More →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: rgba(37, 99, 235, 0.05);">
+        <div class="grid grid-2" style="grid-template-columns: 1fr 1fr; align-items: center;">
+            <div>
+                <h2>Next Big Event <span class="gold-text">Countdown</span></h2>
+                <p>We are counting down to our biggest event of the year: <b>The Global Entertainment Summit</b>.</p>
+                <div class="flex" style="gap: 20px; margin-top: 30px;">
+                    <div class="glass-card" style="padding: 1rem; width: 80px; text-align: center;">
+                        <span id="days" style="font-size: 2rem; display: block; font-weight: bold;">00</span>
+                        <small>Days</small>
+                    </div>
+                    <div class="glass-card" style="padding: 1rem; width: 80px; text-align: center;">
+                        <span id="hours" style="font-size: 2rem; display: block; font-weight: bold;">00</span>
+                        <small>Hrs</small>
+                    </div>
+                    <div class="glass-card" style="padding: 1rem; width: 80px; text-align: center;">
+                        <span id="minutes" style="font-size: 2rem; display: block; font-weight: bold;">00</span>
+                        <small>Min</small>
+                    </div>
+                    <div class="glass-card" style="padding: 1rem; width: 80px; text-align: center;">
+                        <span id="seconds" style="font-size: 2rem; display: block; font-weight: bold;">00</span>
+                        <small>Sec</small>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <blockquote style="font-size: 1.5rem; border-left: 5px solid var(--gold); padding-left: 20px; font-style: italic;">
+                    "EventX Pro didn't just manage our event; they created a legacy. The attention to detail was beyond anything we've seen."
+                    <br><br>
+                    <cite style="font-size: 1rem; color: var(--electric-blue)">— CEO, Global Tech Inc.</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">EVENT<span>X</span> PRO</div>
+                <p style="margin-top: 15px; font-size: 0.9rem; color: var(--metallic);">The world's leading luxury event management firm, delivering high-impact experiences.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="corporate-events.html">Corporate Events</a></li>
+                    <li><a href="wedding-events.html">Weddings</a></li>
+                    <li><a href="concert-management.html">Concerts</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <address style="font-style: normal; color: var(--metallic); font-size: 0.9rem;">
+                    123 Event Skyline Blvd,<br>
+                    Luxury Suite 404,<br>
+                    Mumbai, India<br>
+                    Email: info@eventxpro.com
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 EventX Pro. All Rights Reserved. <del>Old Version</del> <ins>v2.0 Elite</ins>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
